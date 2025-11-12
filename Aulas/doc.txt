@@ -1,0 +1,28 @@
+Documentação HTML:
+https://www.w3schools.com/html/html_intro.asp
+
+HTML Semântico:
+https://developer.mozilla.org/pt-BR/docs/Glossary/Semantics
+
+Documentação CSS:
+https://www.w3schools.com/css/css_intro.asp
+
+Paleta de Cores:
+https://colorhunt.co/
+
+Classes CSS:
+https://www.w3schools.com/cssref/sel_class.php
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/class
+
+Box Model:
+https://www.w3schools.com/css/css_boxmodel.asp
+
+Box Sizing:
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing
+
+Flexbox:
+https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/CSS_layout/Flexbox
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+Fontes:
+https://fonts.google.com/
