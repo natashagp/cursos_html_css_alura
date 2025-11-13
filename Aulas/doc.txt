@@ -26,3 +26,15 @@ https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
 Fontes:
 https://fonts.google.com/
+
+CSS Border:
+https://www.w3schools.com/css/css_border.asp
+
+CSS Hover:
+https://www.w3schools.com/cssref/sel_hover.php
+
+CSS Padding:
+https://www.w3schools.com/css/css_padding.asp
+
+CSS Variables:
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties
